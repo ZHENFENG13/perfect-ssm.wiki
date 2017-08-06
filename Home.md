@@ -1,6 +1,6 @@
-## ssm-demo
+## perfect-ssm
 
-Spring+SpringMVC+Mybatis+easyUI实现简单的后台管理系统
+更完善的Spring+SpringMVC+Mybatis+easyUI后台管理系统，相较于原ssm-demo仓库，perfect-ssm仓库重新调整了目录结构，只保留了maven这一可以继续优化的目录并且对其中的代码做了删改，同时也增加了RESTful API和缓存模块。
 
 ## Quick Start
 
