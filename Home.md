@@ -14,4 +14,4 @@ Spring+SpringMVC+Mybatis+easyUI实现简单的后台管理系统
 
 ## Preview(项目预览图片)
 
-[预览图](https://github.com/ZHENFENG13/ssm-demo/wiki/Previews)
+[预览图](https://github.com/ZHENFENG13/perfect-ssm/wiki/Previews)
